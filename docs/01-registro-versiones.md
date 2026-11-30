@@ -181,6 +181,14 @@
       Actualización del Capítulo VIII: reemplazo de 8.3.4 por el diseño y estado de las entrevistas de validación To-Be; se registra que el insumo recibido acredita cero participantes humanos y que sus diálogos y puntuaciones son material de planificación, no resultados. Se mantiene el Shareback en 8.5.1, se aclaran las métricas pendientes en 8.4 y se actualizan las referencias al video About-the-Product en los Capítulos V y VIII y en anexos.
     </td>
   </tr>
+  <tr>
+    <td align="center">V1.19.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      Corrección del registro To-Be del Capítulo VIII con ocho participantes confirmados por el equipo (cuatro empleados y cuatro profesionales de RR. HH.) y resultados agregados de QB-01–QB-08; actualización de la interpretación, brechas de trazabilidad y repriorización; sincronización de las métricas y conclusiones. Se mantiene como pendiente completar metadatos de sesión y las medidas no proporcionadas.
+    </td>
+  </tr>
 
 </tbody>
 </table>
