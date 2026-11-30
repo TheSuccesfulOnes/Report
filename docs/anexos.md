@@ -15,7 +15,7 @@ La relación se amplía con cada entrega del proyecto. Cada video indica la entr
 
 | Entrega | Material | Enlace |
 | :--- | :--- | :--- |
-| AV1 | About the Product — video de presentación de SafeSpace | [Ver en YouTube](https://youtu.be/LQMtdRskbRs) · [Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=g11Gr9) |
+| AV1 | About the Product — video de presentación de SafeSpace | [Ver en YouTube](https://youtu.be/LQMtdRskbRs) · [Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA?e=68BqeS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | AV1 | Exposición AV1 | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c630_upc_edu_pe/IQCMrgPbZR7qQqwR238OZomZAecNXBTj96MNbKUz5qdsMOM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiJ9fQ%3D&e=kFGtG3) |
 | Trabajo Parcial | Exposición del Trabajo Parcial | Pendiente: agregar el enlace privado de Microsoft Stream. |
 | AV2 | Exposición AV2 | Pendiente: agregar el enlace privado de Microsoft Stream. |

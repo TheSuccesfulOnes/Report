@@ -380,29 +380,51 @@ Plan candidato para iteraciones posteriores a los cuatro sprints organizados en 
 
 Los totales ayudan a discutir alcance y capacidad; no representan la velocidad histórica del equipo. Los puntos y roles pueden ajustarse durante la planificación.
 
-### 8.3.4. Shareback and Continuous Learning
+### 8.3.4. To-Be Validation Interviews
 
-**Fecha:** 06/11/2026.
+El archivo `SafeSpace_Validacion_ToBe.md` aporta un borrador de protocolo y perfiles para una futura validación. El propio archivo declara **0 participantes humanos acreditados**, sin versión/dispositivo probado ni tiempos, ayudas o errores medidos. Por ello, sus diálogos se tratan como ejemplos de guion y no como transcripciones, citas ni resultados observados. Esta sección documenta el diseño y el estado real de la validación To-Be.
 
-**Participantes:** integrantes actuales del equipo SafeSpace.
-**Propósito:** compartir los resultados de las sesiones con empleados y RR. HH. y traducirlos en oportunidades de mejora.
+#### 8.3.4.1. Interview Design
 
-| Hallazgo compartido | Fuente | Aprendizaje para el equipo |
+**Objetivo:** explorar si empleados y profesionales de Recursos Humanos comprenden, pueden completar y consideran útiles los flujos To-Be prioritarios, especialmente privacidad y seguimiento de reportes, encuestas, interpretación de indicadores y límites de la orientación digital.
+
+**Muestra objetivo propuesta:** cuatro empleados y cuatro profesionales de Recursos Humanos. Es una meta cualitativa de planificación, no una muestra reclutada ni representativa. Las claves E01–E04 y RH01–RH04 del borrador son perfiles/códigos propuestos; no acreditan la existencia de personas entrevistadas.
+
+| Elemento | Diseño propuesto |
+| :--- | :--- |
+| Segmentos | Empleados y profesionales de Recursos Humanos. |
+| Artefacto evaluado | Prototipo navegable o versión que incorpore las mejoras To-Be incluidas en las tareas; registrar su fidelidad/alcance para no evaluar cambios que aún no existan. |
+| Plataformas | Web y Android solo cuando existan flujos equivalentes; registrar versión, dispositivo y sistema operativo realmente usados en cada sesión. |
+| Instrumento | Entrevista semiestructurada con tareas neutrales y preguntas de seguimiento, sin explicar la solución antes de observar la tarea. |
+| Datos de prueba | Cuentas y escenarios ficticios; no introducir nombres, reportes ni información laboral real. |
+| Registro | Consentimiento, código anónimo, tarea, éxito, duración, errores, ayudas, respuesta de comprensión/confianza y comentario anonimizado. |
+| Análisis | Consolidar por segmento y tarea; informar numeradores y denominadores. Con ocho personas, describir hallazgos de esta muestra sin generalizar porcentajes a una organización. |
+
+| Segmento | Tareas To-Be sugeridas | Preguntas de cierre |
 | :--- | :--- | :--- |
-| La recepción general fue positiva, pero las entrevistas registraron dudas de privacidad y contexto; las puntuaciones explícitas varían o no se desglosan. | Seis entrevistas: E-01–E-03 y RH-01–RH-03. | Mantener la recepción favorable como señal inicial y priorizar claridad de anonimato, contexto del resumen y confirmación de publicación. |
-| Un empleado destacó la creatividad de la propuesta y que era esperada en las empresas. | Comentario recordado y parafraseado por el equipo. | Comunicar con claridad el propósito de SafeSpace. |
-| Se observó lentitud en los despliegues; el equipo la relacionó con los servicios gratuitos utilizados. | Conversación interna de Shareback. | Medir compilación, publicación y primer arranque por componente antes de decidir cambios de proveedor o plan. |
-| Se solicitó publicar SafeSpace en Google Play. | Hallazgo compartido durante el ciclo de validación y Shareback. | Incorporar la distribución oficial Android al To-Be Product Backlog. |
+| Empleados | Revisar qué implica enviar un reporte anónimo; enviar un reporte ficticio y localizar su confirmación/seguimiento; completar una encuesta o registrar el estado de ánimo; identificar qué puede y qué no puede hacer el asistente. | ¿Qué información crees que se guardó y quién podría verla? ¿Qué esperas que ocurra después? ¿Qué parte te generó duda? |
+| Recursos Humanos | Crear y publicar una encuesta de prueba; interpretar un panel indicando periodo, respuestas y población; revisar un reporte ficticio y actualizar su estado. | ¿Qué decisión tomarías con estos datos? ¿Qué información te falta? ¿Qué diferencia ves entre guardar y publicar? |
 
-**Aprendizajes incorporados.** Las entrevistas apoyan una recepción inicial positiva y señalan problemas concretos de interpretación y confianza. Las oportunidades priorizadas son aclarar anonimato y seguimiento de reportes, añadir contexto al resumen, mejorar la confirmación de publicación, explorar Google Play y medir la demora atribuida a los planes gratuitos. TB-01 a TB-05 traducen esos hallazgos en trabajo verificable; TB-06 traduce el hallazgo técnico SEC-01 de 6.2.1.2 (la referencia al usuario que persiste en los reportes anónimos). Las estimaciones y los sprints To-Be son una propuesta inicial, no una asignación nominal acordada.
+Cada participante realizaría las mismas tareas de su segmento en un prototipo o versión y dispositivo registrados. Si se compara web con Android, la comparación debe ser pareada, con tareas equivalentes y el orden de plataforma anotado; si no existen ambos flujos, QB-06 permanece pendiente. El moderador no debe guiar la ejecución; toda ayuda se registra. Al final, se pueden recoger valoraciones de claridad y confianza en una escala de 1 a 5, explicadas como percepción de la persona y no como métrica de adopción.
 
-**Ciclo de aprendizaje:** observar tareas y operación → compartir resultados → priorizar preguntas y mejoras → ejecutar el Sprint To-Be → volver a medir y actualizar el backlog. Cada iteración conservará versión, fecha, segmento y evidencia agregada, sin datos que identifiquen a participantes.
+#### 8.3.4.2. Interview Records
+
+**Estado al cierre de esta versión: ronda To-Be no ejecutada; participantes humanos acreditados: 0.** El documento recibido propone cuatro perfiles por segmento, pero declara cero participantes. Tampoco identifica compilación, dispositivo ni resultados por tarea. En consecuencia, no hay base para informar una cita, una tasa de éxito, un tiempo promedio o una conclusión de entrevistas To-Be.
+
+| Segmento | Meta de planificación | Participantes acreditados | Sesiones/tareas observadas | Resultado |
+| :--- | ---: | ---: | ---: | :--- |
+| Empleados | 4 | 0 | 0 | Pendiente de reclutamiento y ejecución. |
+| Recursos Humanos | 4 | 0 | 0 | Pendiente de reclutamiento y ejecución. |
+
+Las seis entrevistas descritas en 6.3.2 corresponden a una ronda formativa anterior. Se mantienen en su sección y no se reclasifican como validación To-Be. Los 32 intercambios redactados en el archivo recibido y su tabla de prioridades no se agregan como evidencia: con el estado declarado de cero participantes son material de preparación, no observaciones de personas ni puntuaciones medidas.
+
+Para completar el registro tras las sesiones se deben conservar, por código anónimo, fecha, segmento, versión/build, dispositivo, tarea, resultado, tiempo, errores, ayudas, valoración y nota de moderación. La síntesis deberá separar hechos observados, opiniones y propuestas, y actualizar el Question Backlog solo con evidencia trazable.
 
 ## 8.4. Experiment Aftermath & Analysis
 
 ### 8.4.1. Analysis and Interpretation of Results
 
-El análisis disponible corresponde a las seis entrevistas formativas (tres empleados y tres profesionales de RR. HH.; 5 y 6 de noviembre de 2026), al Shareback y a la inspección heurística de 6.3.3 realizada sobre el frontend local con datos sintéticos. **No se ejecutó la ronda cuantitativa comparativa de las tarjetas**; las métricas de abajo se reportan como no medidas cuando no existe una observación homogénea. Las dos pruebas Playwright de capturas heurísticas verifican que se puedan recorrer y capturar las vistas; no cuentan como participantes ni validan hipótesis de producto.
+El análisis disponible corresponde a las seis entrevistas formativas (tres empleados y tres profesionales de RR. HH.; 5 y 6 de noviembre de 2026), al Shareback de 8.5.1 y a la inspección heurística de 6.3.3 realizada sobre el frontend local con datos sintéticos. El archivo `SafeSpace_Validacion_ToBe.md` declara 0 participantes humanos acreditados y no registra versión, dispositivo ni mediciones; sus diálogos y puntuaciones propuestas no se cuentan como resultados de la ronda. **La validación de entrevistas To-Be y la ronda cuantitativa comparativa de las tarjetas no se ejecutaron**; las métricas de abajo se reportan como no medidas cuando no existe una observación homogénea. Las dos pruebas Playwright de capturas heurísticas verifican que se puedan recorrer y capturar las vistas; no cuentan como participantes ni validan hipótesis de producto.
 
 | Pregunta | Resultado cuantitativo disponible | Interpretación de la evidencia | Estado |
 | :--- | :--- | :--- | :--- |
@@ -419,7 +441,7 @@ La evaluación heurística agregó tres problemas accionables: desajuste entre l
 
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
-La revisión vuelve a puntuar las preguntas **con la misma fórmula** de 8.1.4: `(6 − Confianza) + Riesgo + Impacto + Interés`. La revaloración incorpora las seis entrevistas, SEC-01 y los tres hallazgos heurísticos; no incorpora resultados de las métricas que siguen pendientes. Los valores son juicio de priorización del equipo y deben validarse en la próxima planificación, no estimaciones estadísticas.
+La revisión vuelve a puntuar las preguntas **con la misma fórmula** de 8.1.4: `(6 − Confianza) + Riesgo + Impacto + Interés`. La revaloración incorpora las seis entrevistas formativas, SEC-01 y los tres hallazgos heurísticos; no incorpora resultados de las métricas que siguen pendientes ni los puntajes de planificación del archivo To-Be, que declara cero participantes. Los valores son juicio de priorización del equipo y deben validarse en la próxima planificación, no estimaciones estadísticas.
 
 | Prioridad revisada | ID | Confianza | Riesgo | Impacto | Interés | Puntaje revisado | Puntaje anterior | Motivo del cambio |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
@@ -438,11 +460,11 @@ En empate se ordena por Riesgo y después Impacto, conservando el orden previo s
 
 ### 8.5.1. Shareback Session Artifacts: Learning Workflow
 
-El Shareback registrado se realizó el **06/11/2026** con integrantes del equipo SafeSpace. El resumen de hallazgos y decisiones está en 8.3.4; no se adjuntó una grabación ni un acta independiente de la reunión. Por eso se referencia el resumen incorporado al informe como artefacto de aprendizaje y no se afirma que exista un video de la sesión.
+El Shareback registrado se realizó el **06/11/2026** con integrantes del equipo SafeSpace. Su síntesis se presenta en esta sección; no se adjuntó una grabación ni un acta independiente de la reunión. Por eso se referencia el resumen incorporado al informe como artefacto de aprendizaje y no se afirma que exista un video de la sesión.
 
 | Insumo compartido | Aprendizaje | Decisión de producto o experimento | Evidencia / responsable de continuidad |
 | :--- | :--- | :--- | :--- |
-| Seis entrevistas formativas | Recepción favorable junto con dudas de anonimato, contexto de métricas y confirmación de publicación. | Priorizar TB-06/TB-01, QB-01, QB-04 y QB-08. | Registros 6.3.2 y síntesis 8.3.4; equipo SafeSpace. |
+| Seis entrevistas formativas | Recepción favorable junto con dudas de anonimato, contexto de métricas y confirmación de publicación. | Priorizar TB-06/TB-01, QB-01, QB-04 y QB-08. | Registros 6.3.2 y síntesis de esta sección; equipo SafeSpace. |
 | Demora de despliegues comentada por el equipo | La explicación de “plan gratuito” es una atribución no cuantificada. | Medir al menos cinco despliegues por servicio y calcular mediana y rango (QB-02). | Bitácora por commit y etapa; rol DevOps. |
 | Solicitud de Google Play | Hay una señal de interés, sin conocer su frecuencia ni el éxito de instalación. | Probar instalación/actualización en canal interno y preguntar interés por separado (QB-03). | Registro de tarea con dispositivo/versión; rol Android. |
 | Inspección heurística y SEC-01 | La promesa del reporte debe corresponder a la identidad almacenada; resumen y canal también requieren contexto y mejor encontrabilidad. | Corregir persistencia, actualizar lenguaje y volver a probar tareas (TB-06, TB-01, TB-04). | Capítulo VI, tres hallazgos con captura; backend, web y RR. HH. |
@@ -457,7 +479,7 @@ El video **About the Product-SafeSpace** dura 02:06 y presenta el problema, la p
 
 | Evidencia | Registro |
 | :--- | :--- |
-| Microsoft 365 / Stream | [Ver About the Product-SafeSpace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=g11Gr9) |
+| Microsoft 365 / Stream | [Ver About the Product-SafeSpace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA?e=68BqeS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | YouTube | [Ver About the Product-SafeSpace](https://youtu.be/LQMtdRskbRs) |
 | Retroalimentación registrada | Paráfrasis autorizada por el equipo: un empleado describió SafeSpace como una aplicación creativa y esperada en una empresa; no es una cita textual. |
 

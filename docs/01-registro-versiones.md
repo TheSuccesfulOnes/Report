@@ -173,6 +173,14 @@
       Revisión de los Capítulos VI–VIII y conclusiones para el Trabajo Final: formato de evaluación heurística según Anexo D con capturas Playwright sobre datos sintéticos; resultado local de 489 pruebas Vitest y dos recorridos de captura aprobados; CI del frontend documentada y check de despliegue Vercel clasificado por separado; ocho preguntas cuantificables con fórmulas, análisis y repriorización explícitos; matriz ética y de impacto según Anexo F; corrección de 6.4 según la aclaración docente sobre auditoría propia y registro de videos aún no disponibles.
     </td>
   </tr>
+  <tr>
+    <td align="center">V1.18.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      Actualización del Capítulo VIII: reemplazo de 8.3.4 por el diseño y estado de las entrevistas de validación To-Be; se registra que el insumo recibido acredita cero participantes humanos y que sus diálogos y puntuaciones son material de planificación, no resultados. Se mantiene el Shareback en 8.5.1, se aclaran las métricas pendientes en 8.4 y se actualizan las referencias al video About-the-Product en los Capítulos V y VIII y en anexos.
+    </td>
+  </tr>
 
 </tbody>
 </table>
