@@ -189,6 +189,14 @@
       Corrección del registro To-Be del Capítulo VIII con ocho participantes confirmados por el equipo (cuatro empleados y cuatro profesionales de RR. HH.) y resultados agregados de QB-01–QB-08; actualización de la interpretación, brechas de trazabilidad y repriorización; sincronización de las métricas y conclusiones. Se mantiene como pendiente completar metadatos de sesión y las medidas no proporcionadas.
     </td>
   </tr>
+  <tr>
+    <td align="center">V1.20.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      Corrección de resultados reportados para QB-02 (cinco despliegues), QB-03 (interés verbal de los cuatro participantes) y QB-06 (duración de 5–10 minutos por plataforma); actualización de brechas y conclusiones. Se señalan los desgloses que aún faltan para confirmar los indicadores autónomos y por componente.
+    </td>
+  </tr>
 
 </tbody>
 </table>
