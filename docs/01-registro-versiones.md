@@ -221,6 +221,14 @@
       QB-08 precisa el resultado agregado: 8/8 tareas completadas (100 %), 0 intervenciones y 4 errores totales; queda pendiente clasificar y describir los errores por tarea.
     </td>
   </tr>
+  <tr>
+    <td align="center">V1.24.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      Incorporación de QB-02 (5/5 despliegues disponibles y conteo por componente), QB-03 (4/4 actualizaciones, conservación de datos e interés 4.75/5), QB-06 (tiempos pareados E01–E04) y QB-08 (3 errores en encuesta, 1 en reporte, corregidos sin ayuda). Se excluyen como evidencia real los ejemplos de error marcados como simulados.
+    </td>
+  </tr>
 
 </tbody>
 </table>
