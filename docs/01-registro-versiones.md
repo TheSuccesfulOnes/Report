@@ -205,6 +205,14 @@
       Incorporación del desglose de QB-04 (4/4 aciertos por ítem y en conjunto), QB-05 (3/4 finalizaciones sin ayuda y 1/4 con ayuda) y QB-08 (4/4 profesionales de RR. HH. completaron ambas tareas sin ayuda); actualización de análisis y conclusiones.
     </td>
   </tr>
+  <tr>
+    <td align="center">V1.22.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      Precisión de QB-04: los dos errores reportados ocurrieron antes de las respuestas correctas; se conserva la ayuda registrada sin atribución individual.
+    </td>
+  </tr>
 
 </tbody>
 </table>
