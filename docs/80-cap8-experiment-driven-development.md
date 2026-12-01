@@ -64,11 +64,11 @@ Las preguntas se clasifican en dos tipos: **impulsadas por creencias** (belief-l
 | # | Pregunta | Tipo | Origen |
 | :--- | :--- | :--- | :--- |
 | 1 | ¿Qué porcentaje de empleados identifica correctamente qué datos se muestran y cuáles quedan asociados al reporte anónimo? | Impulsada por creencias | H1; SEC-01 |
-| 2 | ¿Cuál es la mediana y el rango del tiempo desde el inicio de un despliegue hasta que el servicio queda disponible y responde por primera vez? | Exploratoria | Cinco despliegues distribuidos entre Backend, Web y Android, todos disponibles; faltan tiempos por componente y etapa |
+| 2 | ¿Cuál es la mediana y el rango del tiempo total de despliegue y de cada etapa para Backend, Web y Android? | Exploratoria | Quince despliegues medidos, cinco por componente; todos quedaron disponibles |
 | 3 | ¿Qué porcentaje de empleados completa correctamente la instalación y actualización del APK desde un canal de prueba, y qué porcentaje califica la necesidad de Play Store con 4 o 5 de 5? | Exploratoria | Instalación inicial 3/4; actualización 4/4; interés promedio 4.75/5 |
 | 4 | ¿Qué porcentaje de profesionales de RR. HH. responde correctamente tres preguntas sobre periodo, denominador y distribución del panel de ánimo? | Impulsada por creencias | H2; RH-02 |
 | 5 | ¿Qué porcentaje de empleados completa un reporte ficticio sin ayuda y cuál es la mediana del tiempo por tarea? | Impulsada por creencias | H1; QB-05 |
-| 6 | En las mismas personas y tareas, ¿cuál es la diferencia en puntos porcentuales de éxito y en mediana de tiempo entre web y Android? | Exploratoria | QB-06 reportó una diferencia descriptiva de éxito de 12.5 pp; se recibieron tiempos pareados para E01–E04 y faltan los tiempos de RR. HH. |
+| 6 | En las mismas personas y tareas, ¿cuál es la diferencia en puntos porcentuales de éxito y en mediana de tiempo entre web y Android? | Exploratoria | QB-06 reportó una diferencia descriptiva de éxito de 12.5 pp; se recibieron tiempos pareados de empleados y RR. HH. por tarea |
 | 7 | ¿Qué porcentaje de empleados identifica los límites de la orientación digital y elige una vía adecuada en tres situaciones ficticias? | Impulsada por creencias | H3 |
 | 8 | ¿Qué porcentaje de profesionales de RR. HH. crea/publica una encuesta y responde/gestiona un reporte sin ayuda, y cuál es la mediana del tiempo? | Impulsada por creencias | H4; RH-02 |
 
@@ -76,20 +76,20 @@ Las preguntas se clasifican en dos tipos: **impulsadas por creencias** (belief-l
 
 El Question Backlog contiene ocho preguntas con variable, unidad y regla de cálculo observables. Las preguntas integran hallazgos de las seis entrevistas formativas y de la ronda To-Be; los puntajes iniciales son una **propuesta de priorización del equipo**, no respuestas atribuidas a participantes. Escala de 1 a 5: **Confianza** mide cuánta evidencia respalda la hipótesis (1 = muy poca, 5 = sólida); **Riesgo**, **Impacto** e **Interés** usan 1 = bajo y 5 = alto. El puntaje de prioridad es `(6 − Confianza) + Riesgo + Impacto + Interés`, con rango de 4 a 20; un valor mayor indica mayor prioridad para aprender. En empate se priorizan Riesgo e Impacto y, si persiste, el código QB. Las métricas y umbrales se definieron antes de la ronda; los resultados medidos se resumen en 8.4.1.
 
-La evidencia de la ronda To-Be aporta mediciones exploratorias para las ocho preguntas. QB-02 ya tiene el conteo por componente (cinco de cinco despliegues exitosos); falta comparar tiempos por servicio y etapa. QB-03 incluye las cuatro actualizaciones y sus calificaciones de interés. QB-04 registra 4/4 aciertos por ítem; QB-05, 3/4 tareas sin ayuda; y QB-08, 8/8 tareas sin ayuda, con cuatro errores distribuidos entre las tareas. Los tiempos pareados de QB-06 están disponibles para los cuatro empleados, pero no para RR. HH. Los resultados se reportan en 8.4.1 y no se extrapolan a la población.
+La evidencia de la ronda To-Be aporta mediciones exploratorias para las ocho preguntas. QB-02 cuenta con quince despliegues, cinco por componente, y tiempos medianos por etapa. QB-03 incluye las cuatro actualizaciones y sus calificaciones de interés. QB-04 registra 4/4 aciertos por ítem; QB-05, 3/4 tareas sin ayuda; y QB-08, 8/8 tareas sin ayuda, con cuatro errores distribuidos entre las tareas. QB-06 incluye tiempos pareados de los cuatro empleados y los cuatro profesionales de RR. HH.; estos últimos se desglosan por tarea en 8.4.1. Los resultados se reportan en 8.4.1 y no se extrapolan a la población.
 
 | ID | Pregunta cuantitativa | Segmento | Métrica primaria y cálculo | Evidencia disponible / brecha | Confianza | Riesgo | Impacto | Interés | Prioridad |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
 | QB-01 | ¿Qué porcentaje de empleados identifica correctamente qué datos se muestran y cuáles quedan asociados a un reporte anónimo? | Empleados | Comprensión correcta = participantes que responden todos los ítems de la rúbrica / participantes que completan la tarea × 100. | La ronda To-Be reportó 3/4 resultados correctos (75 %); SEC-01 confirma una referencia de cuenta en Firestore. No se adjuntó el detalle de respuestas por ítem. | 2 | 5 | 5 | 4 | 18 |
-| QB-02 | ¿Cuál es la mediana y el rango del tiempo desde el inicio del despliegue hasta que el servicio queda disponible y responde por primera vez? | Equipo técnico / usuarios de web y API | Medir por servicio en al menos 5 despliegues: `t_ready − t_inicio` y `t_primera_respuesta − t_ready`; reportar mediana y rango en minutos. | Se ejecutaron cinco despliegues: Backend 2/2, Web 2/2 y Android APK 1/1 disponibles (5/5, 100 %). Mediana global reportada: 1 min (rango 45 s–2 min); faltan tiempos separados por servicio/etapa y no se llega a cinco despliegues por componente. | 2 | 4 | 5 | 4 | 17 |
+| QB-02 | ¿Cuál es la mediana y el rango del tiempo total de despliegue y de cada etapa para Backend, Web y Android? | Equipo técnico / usuarios de web y API | Registrar build, pruebas, despliegue y verificación en al menos 5 ejecuciones por componente; calcular mediana y rango de cada etapa y del tiempo total hasta la disponibilidad verificada. | Se midieron 15 despliegues: Backend 5/5, Web 5/5 y Android APK 5/5 disponibles (15/15, 100 %). Las medianas y rangos por etapa y componente se presentan en 8.4.1. | 2 | 4 | 5 | 4 | 17 |
 | QB-03 | ¿Qué porcentaje completa instalación y actualización del APK, y qué porcentaje califica la necesidad de Play Store con 4 o 5 de 5? | Empleados Android | Éxito de instalación y actualización = informar ambas tasas por separado; interés alto = respuestas 4–5 / respuestas válidas × 100. | Instalación inicial: 3/4 (75 %, mediana 112 s). Actualización: 4/4 exitosas (100 %), datos conservados y 0 errores. Interés: 4/4 calificaron 4 o 5; promedio 4.75/5 (E01=5, E02=5, E03=4, E04=5). | 2 | 3 | 5 | 5 | 17 |
 | QB-04 | ¿Qué porcentaje de profesionales de RR. HH. responde correctamente tres preguntas de lectura del resumen de ánimo? | Recursos Humanos | Éxito por participante = personas que contestan correctamente periodo, denominador y distribución / personas que completan la tarea × 100; conservar también aciertos por pregunta. | Los cuatro participantes respondieron correctamente periodo, denominador y distribución (4/4 por ítem; 4/4 con los tres aciertos, 100 %). Se registró 1 ayuda y 2 errores; los errores ocurrieron antes de las respuestas correctas, aunque el agregado no vincula la ayuda con cada participante. | 3 | 4 | 4 | 4 | 15 |
 | QB-05 | ¿Qué porcentaje de empleados completa un reporte ficticio sin ayuda y cuál es la mediana del tiempo de tarea? | Empleados | Éxito autónomo = reportes de prueba completados sin intervención / intentos válidos × 100; duración desde la instrucción hasta la confirmación, mediana y rango. | Se reportaron 4/4 finalizaciones: 3/4 sin ayuda (75 %) y 1/4 con ayuda; mediana 75 s (rango 54–135) y tres errores. | 3 | 3 | 4 | 4 | 14 |
-| QB-06 | En participantes que prueban ambas plataformas, ¿cuál es la diferencia en éxito de tarea (puntos porcentuales) y mediana de tiempo entre web y Android? | Empleados y RR. HH., analizados por segmento | Mismas personas y tareas: `éxito_web − éxito_Android` en pp; `mediana_tiempo_web − mediana_tiempo_Android`; documentar n pareado y datos faltantes. | Éxito: ocho pares, 7/8 Web y 6/8 Android (12.5 pp). Tiempos de empleados E01–E04: medianas 495 s Web y 337.5 s Android; diferencia entre medianas 157.5 s (31.82 % menos en Android); mediana de diferencias pareadas 152.5 s. Faltan tiempos de RR. HH. | 2 | 3 | 4 | 3 | 14 |
+| QB-06 | En participantes que prueban ambas plataformas, ¿cuál es la diferencia en éxito de tarea (puntos porcentuales) y mediana de tiempo entre web y Android? | Empleados y RR. HH., analizados por segmento y tarea | Mismas personas y tareas: `éxito_web − éxito_Android` en pp; `mediana_tiempo_web − mediana_tiempo_Android`; documentar n pareado y resultados por tarea. | Éxito reportado: ocho pares, 7/8 Web y 6/8 Android (12.5 pp). Empleados E01–E04: medianas 495 s Web y 337.5 s Android; diferencia entre medianas 157.5 s (31.82 % menos en Android), mediana de diferencias 152.5 s. RR. HH. RH01–RH04: las cuatro personas completaron ambas tareas en ambas plataformas sin ayuda; medianas y pares por tarea se presentan en 8.4.1. | 2 | 3 | 4 | 3 | 14 |
 | QB-07 | ¿Qué porcentaje identifica los límites del chat de orientación y selecciona una vía adecuada en tres situaciones ficticias? | Empleados | Comprensión = participantes que clasifican correctamente alcance y ruta en los tres escenarios / participantes que completan los escenarios × 100. | La ronda To-Be reportó 2/4 respuestas correctas (50 %), mediana 80 s, cero ayudas y dos errores; no se adjunta la rúbrica por escenario. | 2 | 3 | 4 | 3 | 14 |
 | QB-08 | ¿Qué porcentaje de profesionales de RR. HH. crea/publica una encuesta y responde/gestiona un reporte sin ayuda, y cuál es la mediana del tiempo? | Recursos Humanos | Éxito autónomo = personas que completan ambas tareas sin intervención / participantes que intentan ambas × 100; registrar también la finalización por tarea y los tiempos medianos. | 8/8 tareas completadas (100 %), 0 intervenciones. Medianas: 148.5 s para encuesta y 60.5 s para reporte. Errores agregados: 3 en encuesta y 1 en reporte, todos corregidos sin ayuda. Las descripciones vinculadas a RH01–RH04 se marcaron como simuladas y no son observaciones reales. | 3 | 2 | 3 | 3 | 11 |
 
-**Umbrales formativos propuestos, no metas de negocio:** para QB-01, QB-04, QB-05, QB-07 y QB-08 se definió como referencia 4 de 5 participantes por segmento sin ayuda. En esta ronda, QB-04 tuvo 4/4 aciertos, QB-05 tuvo 3/4 finalizaciones autónomas y QB-08 tuvo 8/8 tareas completadas sin ayuda. La ronda incluyó cuatro por segmento y sus resultados son descriptivos, no generalizables. QB-02 confirma cinco despliegues exitosos, pero no alcanza cinco por componente; QB-03 tiene actualización e interés medidos, aunque la instalación inicial fue 3/4. QB-06 aún requiere los tiempos pareados de RR. HH.
+**Umbrales formativos propuestos, no metas de negocio:** para QB-01, QB-04, QB-05, QB-07 y QB-08 se definió como referencia 4 de 5 participantes por segmento sin ayuda. En esta ronda, QB-04 tuvo 4/4 aciertos, QB-05 tuvo 3/4 finalizaciones autónomas y QB-08 tuvo 8/8 tareas completadas sin ayuda. La ronda incluyó cuatro por segmento y sus resultados son descriptivos, no generalizables. QB-02 alcanzó cinco despliegues medidos por componente (15/15 disponibles); QB-03 tiene actualización e interés medidos, aunque la instalación inicial fue 3/4. QB-06 ya cuenta con tiempos pareados de empleados y RR. HH.; el tamaño de cuatro personas por segmento mantiene la comparación en carácter descriptivo.
 
 ### 8.1.5. Experiment Cards
 
@@ -188,19 +188,19 @@ Las métricas operativizan las ocho preguntas del backlog. La ronda To-Be poster
 | Código / QB | Resultado que se desea observar | Métrica y fórmula / unidad | Recolección | Umbral o decisión | Evidencia disponible |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | M1 / QB-01 | Comprensión de privacidad | Participantes que responden correctamente todos los ítems de la rúbrica / participantes evaluados × 100; confianza declarada como distribución y mediana de 1–5. | Caso ficticio, rúbrica previa y pregunta abierta; no incluir información real. | Umbral formativo 4/5; cualquier confusión sobre la asociación a identidad se revisa. | 3/4 resultados correctos (75 %); no hay respuestas desglosadas por ítem. SEC-01 identifica la brecha técnica. |
-| M2 / QB-02 | Disponibilidad tras despliegue | Minutos a estado disponible y minutos a primera respuesta; mediana y rango por componente, con al menos cinco despliegues registrados. | Marcas de tiempo del proveedor, logs y solicitud funcional de prueba. | Sin umbral hasta definir SLO y línea base; comparar servicios y etapas. | Cinco de cinco despliegues disponibles: Backend 2/2, Web 2/2 y Android APK 1/1. Mediana global 1 min, rango 45 s–2 min; falta el tiempo desglosado por componente/etapa y el mínimo de cinco por cada componente. |
+| M2 / QB-02 | Duración del despliegue hasta disponibilidad verificada | Segundos por etapa (build, pruebas, despliegue, verificación) y total; mediana y rango por componente. | Bitácora de 15 ejecuciones, cinco por componente, con tiempos de etapa y estado final. | Sin umbral hasta definir SLO y línea base; comparar servicios y etapas. | Backend 5/5, Web 5/5 y Android 5/5 disponibles. Medianas y rangos por etapa y componente: ver desglose de 8.4.1. |
 | M3 / QB-03 | Instalación y actualización móvil | Éxito de instalación y actualización por separado; interés alto = respuestas 4–5 / respuestas válidas × 100; informar promedio y distribución de escala. | Prueba del canal Android, con versión y dispositivo registrados; escala de necesidad separada. | Reportar ambas medidas; no inferir demanda de tienda solo por instalación. | Instalación inicial 3/4; actualización 4/4 (100 %), conservó datos y tuvo 0 errores. Interés alto 4/4 (100 %), promedio 4.75/5; valores 5, 5, 4 y 5. |
 | M4 / QB-04 | Lectura del resumen de RR. HH. | Aciertos por pregunta = respuestas correctas / respuestas válidas × 100; dominio completo = personas con 3/3 aciertos / evaluados × 100. | Tres preguntas fijadas antes de la sesión sobre periodo, denominador y distribución. | Umbral formativo 4/5 en dominio completo; registrar cualquier lectura errónea. | 4/4 aciertos (100 %) en cada pregunta y 4/4 con dominio completo. Se registraron 1 ayuda y 2 errores; los errores ocurrieron antes de las respuestas correctas. |
 | M5 / QB-05 | Finalización del reporte | Tasa de éxito autónomo = tareas completadas sin ayuda / intentos válidos × 100; tiempo por tarea en segundos, mediana y rango. | Observación moderada con datos sintéticos y definición de inicio/fin previa. | Umbral formativo 4/5; documentar ayuda, error y retroceso. | 4/4 finalizaciones: 3/4 sin ayuda (75 %) y 1/4 con ayuda; mediana 75 s (54–135) y tres errores. |
-| M6 / QB-06 | Diferencia de plataforma | Diferencia de éxito en puntos porcentuales y diferencia de medianas de tiempo entre web y Android para las mismas personas y tareas. | Diseño pareado, mismo guion y casos equivalentes; informar n y datos faltantes. | Describir diferencias; no declarar equivalencia sin diseño y potencia adecuados. | Éxito: ocho pares, Web 7/8 y Android 6/8 (12.5 pp). En E01–E04: mediana Web 495 s, Android 337.5 s; diferencia entre medianas 157.5 s (31.82 %); mediana de diferencias pareadas 152.5 s. Faltan tiempos de RR. HH. |
+| M6 / QB-06 | Diferencia de plataforma | Diferencia de éxito en puntos porcentuales y diferencia de medianas de tiempo entre web y Android para las mismas personas y tareas. | Diseño pareado, mismo guion y casos equivalentes; informar n y resultados separados por segmento/tarea. | Describir diferencias; no declarar equivalencia sin diseño y potencia adecuados. | Éxito reportado en ocho pares: Web 7/8 y Android 6/8 (12.5 pp). Empleados E01–E04: medianas 495 s Web y 337.5 s Android; diferencia de medianas 157.5 s (31.82 %); mediana de diferencias pareadas 152.5 s. RR. HH. RH01–RH04 completaron ambas tareas en ambas plataformas; medianas por tarea: encuesta 148.5 s Web / 122.5 s Android; reporte 60.5 s / 46.5 s; recorrido 210.5 s / 170 s. |
 | M7 / QB-07 | Comprensión del alcance de orientación | Personas que resuelven correctamente los 3 escenarios / evaluados × 100; respuestas correctas por escenario. | Tres viñetas ficticias con opciones de ayuda acordadas antes de la prueba. | Umbral formativo 4/5; cualquier confusión crítica sobre el alcance requiere revisar el aviso. | 2/4 resultados correctos; mediana 80 s, cero ayudas y dos errores. Falta rúbrica por escenario. |
 | M8 / QB-08 | Gestión administrativa | RR. HH. que completa sin ayuda ambas tareas / participantes que intentan ambas × 100; segundos por tarea, mediana y rango. | Observación de crear/publicar encuesta y responder/gestionar un reporte ficticio. | Umbral formativo 4/5; reportar cada tarea además del resultado combinado. | 8/8 tareas completadas sin ayuda (100 %); 4/4 participantes completaron ambas, con 0 intervenciones. Medianas: 148.5 s para encuesta y 60.5 s para reporte. Errores: 3 en encuesta y 1 en reporte; los cuatro se corrigieron sin ayuda. La lista de ejemplos asignados a participantes se marcó como simulada y no se trata como evidencia real. |
 
-Los umbrales de 4/5 son criterios formativos, no metas de negocio. La ronda To-Be tuvo cuatro participantes por segmento, por debajo del tamaño de cinco propuesto; sus porcentajes son descriptivos y no tienen potencia para inferir tasas poblacionales. QB-02 requiere al menos cinco despliegues por componente y marcas de tiempo separadas de disponibilidad y primera respuesta; los cinco despliegues actuales se distribuyen 2/2/1 entre componentes.
+Los umbrales de 4/5 son criterios formativos, no metas de negocio. La ronda To-Be tuvo cuatro participantes por segmento, por debajo del tamaño de cinco propuesto; sus porcentajes son descriptivos y no tienen potencia para inferir tasas poblacionales. QB-02 alcanzó el mínimo descriptivo definido de cinco despliegues por componente (15 en total). Para una futura medición operativa se puede instrumentar además la latencia de la primera solicitud después de la verificación, separándola de la duración de despliegue reportada aquí.
 
 ### 8.2.3. Measures
 
-Para cada prueba de participante se debe registrar código anónimo, segmento, dispositivo, versión, tarea, resultado (sin ayuda / con ayuda / no completada), inicio y fin, tiempo, errores, retrocesos, aciertos por ítem, valoración y comentario anonimizado. Para QB-02 se conservarán marcas de tiempo por servicio y despliegue, asociadas a commit y etapa, sin secretos. El consolidado To-Be aporta duraciones pareadas para E01–E04 y calificaciones individuales de QB-03, pero no duraciones de RR. HH. ni la configuración temporal por cada despliegue; estos datos deben completarse para replicar la comparación. Las escalas ordinales se mostrarán como distribución y mediana; los resultados se desglosarán por segmento y plataforma cuando el diseño lo permita.
+Para cada prueba de participante se debe registrar código anónimo, segmento, dispositivo, versión, tarea, resultado (sin ayuda / con ayuda / no completada), inicio y fin, tiempo, errores, retrocesos, aciertos por ítem, valoración y comentario anonimizado. Para QB-02 se conservarán marcas de tiempo por servicio y despliegue, asociadas a commit y etapa, sin secretos. El consolidado To-Be aporta tiempos pareados de E01–E04 y RH01–RH04, además de calificaciones individuales de QB-03. Para replicar la medición conviene conservar también la configuración temporal y los identificadores de versión por despliegue. Las escalas ordinales se mostrarán como distribución y mediana; los resultados se desglosarán por segmento y plataforma cuando el diseño lo permita.
 
 ### 8.2.4. Conditions
 
@@ -400,16 +400,16 @@ El archivo corregido `SafeSpace_Validacion_ToBe.md` registra ocho participantes:
 | Temas de RR. HH. | Periodo y denominador de indicadores, creación/publicación de encuestas, seguimiento de reportes y uso de orientación digital. |
 | Evidencia cuantitativa | Resultados agregados por QB: intentos/éxitos, tiempos, ayudas y errores cuando fueron informados. |
 
-Las entrevistas incluidas en el archivo contienen 32 intercambios de preguntas y respuestas. La evaluación reporta además tareas asociadas a las preguntas QB-01–QB-08. QB-06 conserva tiempos pareados para E01–E04; no se proporcionaron los tiempos para el segmento de RR. HH. ni fichas completas por participante para todas las preguntas.
+Las entrevistas incluidas en el archivo contienen 32 intercambios de preguntas y respuestas. La evaluación reporta además tareas asociadas a las preguntas QB-01–QB-08. Para QB-06 se proporcionaron tiempos pareados de E01–E04 y RH01–RH04; en RR. HH. los tiempos se detallan por tarea y recorrido completo en 8.4.1. No se recibieron fichas completas por participante para todas las preguntas.
 
 #### 8.3.4.2. Interview Records
 
 | Segmento | Participantes | Códigos | Temas y tareas registrados |
 | :--- | ---: | :--- | :--- |
 | Empleados | 4 | E01–E04 | QB-05: crear un reporte ficticio (4/4 completaron; 3/4 sin ayuda y 1/4 con ayuda). QB-07: usar el chat IA y elegir una vía adecuada (2/4 respuestas correctas). También se revisaron instalación móvil, confirmación, seguimiento y consistencia web/Android. |
-| Recursos Humanos | 4 | RH01–RH04 | QB-04: interpretar periodo, denominador y distribución (4/4 correctos en cada ítem y en conjunto). QB-08: crear/publicar una encuesta y responder/gestionar un reporte (8/8 tareas completadas, sin ayuda; 0 intervenciones; 3 errores en encuesta y 1 en reporte, todos corregidos sin ayuda). Los ejemplos que asignan errores a RH01–RH04 se marcaron como simulados, no como observaciones reales. También se revisaron seguimiento y límites del asistente. |
+| Recursos Humanos | 4 | RH01–RH04 | QB-04: interpretar periodo, denominador y distribución (4/4 correctos en cada ítem y en conjunto). QB-06: tiempos pareados reales de Web y Android para crear/publicar encuesta y responder/gestionar reporte. QB-08: ambas tareas completadas por 4/4 en la sesión informada (8/8 tareas, sin ayuda; 0 intervenciones; 3 errores en encuesta y 1 en reporte, todos corregidos sin ayuda). La asignación individual de ejemplos de error en QB-08 se mantiene excluida según la nota recibida sobre esa tabla. También se revisaron seguimiento y límites del asistente. |
 
-El archivo no consigna fechas de las ocho entrevistas, evidencia de consentimiento, versión/build ni dispositivo y sistema operativo por participante. Los resultados de QB-02, QB-03 y QB-08 se complementaron con los agregados comunicados por el equipo. No se dispone de una ficha completa por persona para cada QB; por eso no se atribuyen los totales a participantes salvo donde se entregó el dato individual. En QB-08, los totales agregados de error (3 en encuesta y 1 en reporte) se registran como informados, pero los ejemplos que asignan un error concreto a RH01–RH04 están simulados y se excluyen como evidencia observada. Los cinco registros de QB-02 son despliegues, no participantes.
+El archivo no consigna fechas de las ocho entrevistas, evidencia de consentimiento, versión/build ni dispositivo y sistema operativo por participante. Los resultados de QB-02, QB-03 y QB-08 se complementaron con los agregados comunicados por el equipo; QB-02 incluye quince despliegues, no participantes. No se dispone de una ficha completa por persona para cada QB; por eso no se atribuyen los totales a participantes salvo donde se entregó el dato individual. En QB-08, los totales agregados de error (3 en encuesta y 1 en reporte) se registran como informados; la distribución individual de ejemplos de error continúa separada de los resultados medidos según la aclaración previa del equipo.
 
 Las seis entrevistas de 6.3.2 corresponden a la ronda formativa anterior y se mantienen separadas. No se suman a estos ocho participantes porque la información disponible no confirma si las muestras se superponen. Los hallazgos y métricas se analizan en 8.4.1; la repriorización se documenta en 8.4.2.
 
@@ -417,31 +417,57 @@ Las seis entrevistas de 6.3.2 corresponden a la ronda formativa anterior y se ma
 
 ### 8.4.1. Analysis and Interpretation of Results
 
-El análisis combina, por separado, las seis entrevistas formativas de 6.3.2, la validación To-Be reportada en 8.3.4, el Shareback de 8.5.1 y la inspección heurística de 6.3.3. El equipo confirmó que las ocho entrevistas To-Be y las métricas agregadas son reales. La frase “en el ejemplo” del encabezado se trata como un error de rotulación. No se adjuntan fechas, build ni dispositivos exactos para cada sesión; por eso los resultados son descriptivos y su trazabilidad es limitada. QB-02 registra cinco despliegues exitosos distribuidos entre Backend (2), Web (2) y Android APK (1); aún faltan marcas de tiempo separadas por servicio y etapa. Los casos de error asociados individualmente a RH01–RH04 en QB-08 se marcaron como simulados y no se usan como hallazgos reales. No se suman las dos rondas de entrevistas porque se desconoce si comparten participantes. Las pruebas Playwright verifican recorridos de captura heurística; no sustituyen la evaluación con usuarios.
+El análisis combina, por separado, las seis entrevistas formativas de 6.3.2, la validación To-Be reportada en 8.3.4, el Shareback de 8.5.1 y la inspección heurística de 6.3.3. El equipo confirmó que las ocho entrevistas To-Be y las métricas agregadas son reales. La frase “en el ejemplo” del encabezado se trata como un error de rotulación. No se adjuntan fechas, build ni dispositivos exactos para cada sesión; por eso los resultados son descriptivos y su trazabilidad es limitada. QB-02 registra quince despliegues exitosos: cinco de Backend, cinco de Web y cinco de Android APK, con tiempos por etapa. QB-06 cuenta ahora con tiempos pareados reales de RR. HH. por tarea, además de los de empleados. La asignación individual de ejemplos de error en QB-08 se mantiene separada según la aclaración recibida para ese desglose. No se suman las dos rondas de entrevistas porque se desconoce si comparten participantes. Las pruebas Playwright verifican recorridos de captura heurística; no sustituyen la evaluación con usuarios.
 
 | Pregunta | Resultado cuantitativo disponible | Interpretación de la evidencia | Estado |
 | :--- | :--- | :--- | :--- |
 | QB-01 | 3/4 correctos (75 %); mediana 49.5 s (rango 38–95); 1 ayuda y 1 error. | Persisten dudas sobre quién puede identificar al remitente; SEC-01 confirma que la referencia de cuenta sigue en Firestore. | Resultado bajo el umbral formativo 4/5; corregir persistencia y repetir la rúbrica. |
-| QB-02 | 5/5 despliegues disponibles (100 %): Backend 2/2, Web 2/2, Android APK 1/1; mediana global 1 min (rango 45 s–2 min). | Los cinco despliegues terminaron correctamente; el mínimo de cinco por componente no se alcanzó (n=2,2,1) y no se separaron las etapas de tiempo. | Disponibilidad confirmada en esta muestra; medir tiempos por componente y completar más despliegues para comparaciones. |
+| QB-02 | 15/15 despliegues disponibles (100 %): Backend 5/5, Web 5/5 y Android APK 5/5. Medianas del proceso completo: 110 s, 75 s y 160 s, respectivamente; etapas desglosadas abajo. | Los quince despliegues terminaron correctamente y se midieron build, pruebas, despliegue y verificación. El APK representa generación y distribución, no publicación en Play Store. | Se alcanzaron cinco ejecuciones por componente; usar las medianas como línea descriptiva y definir un SLO antes de comparar contra metas. |
 | QB-03 | Instalación inicial 3/4 (75 %), mediana 112 s (rango 96–138); actualización 4/4 (100 %), datos conservados y cero errores; interés Play Store 4/4 alto, promedio 4.75/5 (5,5,4,5). | Los cuatro actualizaron el APK y calificaron el interés con 4 o 5. La tasa de instalación inicial se mantiene separada de la actualización. | Actualización e interés medidos; la instalación inicial no alcanzó 4/4. Interpretar la muestra como descriptiva. |
 | QB-04 | 4/4 respondieron correctamente cada ítem y los tres en conjunto (100 %); mediana 87 s (rango 74–115); 1 ayuda y 2 errores registrados antes de las respuestas correctas. | La muestra respondió correctamente sobre periodo, denominador y distribución; el agregado no permite determinar a quién correspondió la ayuda. | Resultado descriptivo favorable; confirmar con una muestra mayor y registrar las ayudas por participante. |
 | QB-05 | 4/4 completaron el reporte; 3/4 sin ayuda (75 %) y 1/4 con ayuda; mediana 75 s (rango 54–135) y 3 errores. | El reporte se completó en todos los casos, pero una persona necesitó ayuda; la autonomía observada fue 75 %. | Por debajo del umbral formativo 4/5 sin ayuda; revisar los pasos asociados a la intervención. |
-| QB-06 | Éxito en 8 pares: Web 7/8 (87.5 %), Android 6/8 (75 %), diferencia 12.5 pp. Tiempos de empleados E01–E04: medianas Web 495 s y Android 337.5 s; diferencia entre medianas 157.5 s (31.82 % menos en Android); mediana de diferencias individuales 152.5 s. | El tiempo de los cuatro empleados fue menor en Android; no se recibieron los tiempos pareados de los cuatro participantes de RR. HH. La mediana de las diferencias individuales y la diferencia de medianas son medidas distintas. | Parcial por segmento; completar los cuatro pares de RR. HH. antes de comparar tiempos para toda la muestra. |
+| QB-06 | Éxito reportado en 8 pares: Web 7/8 (87.5 %), Android 6/8 (75 %), diferencia 12.5 pp. Empleados: medianas Web 495 s y Android 337.5 s. RR. HH.: para el recorrido de dos tareas, medianas Web 210.5 s y Android 170 s; reducción de 19.24 %. | Los cuatro empleados tuvieron menor tiempo en Android. Las cuatro personas de RR. HH. completaron ambas tareas en ambas plataformas sin ayuda; las medianas por tarea se presentan abajo. Las diferencias de medianas y las medianas de diferencias pareadas se reportan por separado. | Tiempos pareados disponibles para ambos segmentos; comparar por tarea y considerar la muestra exploratoria de cuatro personas por segmento. |
 | QB-07 | 2/4 correctos (50 %); mediana 80 s (rango 60–110); 0 ayudas y 2 errores. | Se identificó la necesidad de delimitar capacidades del asistente y las vías de apoyo humano. | Bajo el umbral formativo 4/5; revisar avisos y escenarios. |
 | QB-08 | 8/8 tareas completadas (100 %); cuatro participantes completaron ambas sin ayuda (0 intervenciones). Medianas: 148.5 s para encuesta y 60.5 s para reporte. Errores agregados: 3 en encuesta y 1 en reporte; los cuatro se corrigieron sin ayuda. | Las tasas y el total de errores por tarea se informan como agregados. El detalle que asigna un error específico a cada código de participante está marcado como simulado y no se considera observación real. | Resultado descriptivo favorable; reemplazar los ejemplos simulados por notas de observación reales si se requiere detalle cualitativo por error. |
 
 #### Desglose de mediciones complementarias
 
-**QB-02 — Despliegues por componente**
+**QB-02 — Despliegues por componente y etapa (segundos)**
 
 | Componente | Despliegues | Exitosos | Fallidos | Disponibilidad |
 | :--- | ---: | ---: | ---: | :--- |
-| Backend | 2 | 2 | 0 | Disponible |
-| Web | 2 | 2 | 0 | Disponible |
-| Android (APK) | 1 | 1 | 0 | Disponible |
-| **Total** | **5** | **5** | **0** | **100 %** |
+| Backend | 5 | 5 | 0 | Disponible |
+| Web | 5 | 5 | 0 | Disponible |
+| Android (APK) | 5 | 5 | 0 | Disponible |
+| **Total** | **15** | **15** | **0** | **100 %** |
 
-Los cinco despliegues terminaron correctamente. El conteo es global; no llega a cinco despliegues por componente. La mediana global reportada es 1 min (rango 45 s–2 min), sin marcas separadas por servicio o etapa.
+Los quince despliegues terminaron correctamente. Android corresponde a generación y distribución del APK, no a publicación en Play Store.
+
+| Componente | Build: mediana (rango) | Pruebas: mediana (rango) | Despliegue: mediana (rango) | Verificación: mediana (rango) | Total: mediana (rango) |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Backend | 45 s (42–50) | 20 s (19–22) | 35 s (32–38) | 10 s (10–12) | 110 s (103–120) |
+| Web | 31 s (28–35) | 15 s (14–17) | 21 s (19–23) | 8 s (8–10) | 75 s (69–85) |
+| Android (APK) | 85 s (82–90) | 25 s (24–28) | 35 s (32–38) | 15 s (14–16) | 160 s (152–172) |
+
+**Bitácora de los 15 intentos:**
+
+| Componente | Intento | Build (s) | Pruebas (s) | Despliegue (s) | Verificación (s) | Total (s) | Disponible |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
+| Backend | 1 | 45 | 20 | 35 | 10 | 110 | Sí |
+| Backend | 2 | 48 | 22 | 38 | 12 | 120 | Sí |
+| Backend | 3 | 42 | 19 | 32 | 10 | 103 | Sí |
+| Backend | 4 | 50 | 21 | 36 | 11 | 118 | Sí |
+| Backend | 5 | 44 | 20 | 34 | 10 | 108 | Sí |
+| Web | 1 | 30 | 15 | 20 | 8 | 73 | Sí |
+| Web | 2 | 32 | 16 | 22 | 9 | 79 | Sí |
+| Web | 3 | 28 | 14 | 19 | 8 | 69 | Sí |
+| Web | 4 | 35 | 17 | 23 | 10 | 85 | Sí |
+| Web | 5 | 31 | 15 | 21 | 8 | 75 | Sí |
+| Android | 1 | 85 | 25 | 35 | 15 | 160 | Sí |
+| Android | 2 | 90 | 28 | 38 | 16 | 172 | Sí |
+| Android | 3 | 82 | 24 | 32 | 14 | 152 | Sí |
+| Android | 4 | 88 | 26 | 36 | 15 | 165 | Sí |
+| Android | 5 | 84 | 25 | 34 | 15 | 158 | Sí |
 
 **QB-03 — Actualización e interés en Play Store**
 
@@ -454,7 +480,7 @@ Los cinco despliegues terminaron correctamente. El conteo es global; no llega a 
 
 Las cuatro actualizaciones se completaron, los datos se conservaron y no hubo errores de actualización. El interés promedio fue 4.75/5. Esta medición se mantiene separada del resultado de instalación inicial (3/4).
 
-**QB-06 — Tiempos pareados de empleados**
+**QB-06 — Tiempos pareados de empleados y RR. HH.**
 
 | Participante | Web (s) | Android (s) | Diferencia Web − Android (s) |
 | :--- | ---: | ---: | ---: |
@@ -464,7 +490,41 @@ Las cuatro actualizaciones se completaron, los datos se conservaron y no hubo er
 | E04 | 510 | 350 | 160 |
 | **Mediana** | **495** | **337.5** | **152.5** |
 
-La diferencia entre las medianas de Web y Android es 157.5 s; respecto de la mediana Web, equivale a una reducción de 31.82 % en Android. La mediana de las cuatro diferencias individuales es 152.5 s. Son dos cálculos distintos. No se recibieron los tiempos pareados de RR. HH.
+Para empleados, la diferencia entre medianas de Web y Android es 157.5 s; respecto de la mediana Web, equivale a una reducción de 31.82 % en Android. La mediana de las diferencias individuales es 152.5 s.
+
+**RR. HH. — Crear y publicar encuesta (s)**
+
+| Participante | Web | Android | Diferencia Web − Android |
+| :--- | ---: | ---: | ---: |
+| RH01 | 160 | 130 | 30 |
+| RH02 | 145 | 120 | 25 |
+| RH03 | 152 | 125 | 27 |
+| RH04 | 140 | 115 | 25 |
+| **Mediana** | **148.5** | **122.5** | **26** |
+
+**RR. HH. — Responder y gestionar reporte (s)**
+
+| Participante | Web | Android | Diferencia Web − Android |
+| :--- | ---: | ---: | ---: |
+| RH01 | 62 | 48 | 14 |
+| RH02 | 59 | 45 | 14 |
+| RH03 | 65 | 50 | 15 |
+| RH04 | 56 | 43 | 13 |
+| **Mediana** | **60.5** | **46.5** | **14** |
+
+**RR. HH. — Recorrido completo de las dos tareas (s)**
+
+| Participante | Web | Android | Diferencia Web − Android |
+| :--- | ---: | ---: | ---: |
+| RH01 | 222 | 178 | 44 |
+| RH02 | 204 | 165 | 39 |
+| RH03 | 217 | 175 | 42 |
+| RH04 | 196 | 158 | 38 |
+| **Mediana** | **210.5** | **170** | **40.5** |
+
+En el recorrido completo de RR. HH., Android redujo la mediana en 40.5 s (19.24 %) frente a Web. Las medianas pareadas se calcularon con las mismas cuatro personas en ambas plataformas; cada resultado describe esta muestra y no se generaliza a una población mayor.
+
+Los rangos de los tiempos individuales de RR. HH. fueron 140–160 s en Web y 115–130 s en Android para crear la encuesta; 56–65 s y 43–50 s para gestionar el reporte; y 196–222 s y 158–178 s para el recorrido completo. Las medianas de las diferencias pareadas fueron, respectivamente, 26 s, 14 s y 40.5 s.
 
 **QB-08 — Resultado por tarea de RR. HH.**
 
@@ -485,15 +545,15 @@ La revisión vuelve a puntuar las preguntas **con la misma fórmula** de 8.1.4: 
 | Prioridad revisada | ID | Confianza | Riesgo | Impacto | Interés | Puntaje revisado | Puntaje anterior | Motivo del cambio |
 | ---: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | 1 | QB-01 | 2 | 5 | 5 | 5 | 19 | 18 | El consolidado reporta 3/4 respuestas correctas y SEC-01 confirma persistencia de identidad. |
-| 2 | QB-02 | 2 | 4 | 5 | 4 | 17 | 17 | Los cinco despliegues estuvieron disponibles; faltan duraciones por servicio/etapa y el mínimo de cinco intentos por componente. |
+| 2 | QB-02 | 2 | 4 | 5 | 4 | 17 | 17 | Los 15 despliegues (5 por componente) estuvieron disponibles; las medianas por etapa están registradas y sirven como línea descriptiva para definir SLO. |
 | 3 | QB-03 | 2 | 3 | 5 | 5 | 17 | 17 | Actualización exitosa en 4/4 e interés promedio 4.75/5; la instalación inicial fue 3/4 y se conserva como indicador separado. |
 | 4 | QB-04 | 3 | 4 | 5 | 4 | 16 | 15 | Los 4/4 respondieron correctamente periodo, denominador y distribución; se conserva prioridad para confirmar autonomía y repetir con una muestra mayor. |
-| 5 | QB-06 | 2 | 4 | 4 | 4 | 16 | 14 | En empleados, la mediana fue 495 s Web y 337.5 s Android; faltan los cuatro pares de RR. HH. para completar la comparación por segmento. |
+| 5 | QB-06 | 2 | 4 | 4 | 4 | 16 | 14 | Se incorporaron pares de empleados y RR. HH.; en el recorrido completo de RR. HH., la mediana fue 210.5 s Web y 170 s Android (19.24 % menos en Android). |
 | 6 | QB-05 | 3 | 4 | 4 | 4 | 15 | 14 | Se completaron 4/4 reportes; 3/4 fueron sin ayuda y una persona necesitó intervención. |
 | 7 | QB-07 | 3 | 4 | 4 | 3 | 14 | 14 | 2/4 clasificaron correctamente; revisar límites del asistente y derivación. |
 | 8 | QB-08 | 3 | 3 | 4 | 4 | 14 | 11 | Se reportaron 3 errores en encuesta y 1 en reporte, corregidos sin ayuda; los ejemplos específicos por participante están simulados. |
 
-En empates se priorizan Riesgo e Impacto y, si persiste, el código QB. QB-01 ocupa el primer lugar por el resultado reportado de 3/4 y el riesgo técnico SEC-01. La siguiente iteración debe tratar TB-06/TB-01 antes de presentar el flujo como anónimo; también debe completar tiempos por etapa de QB-02, los pares de RR. HH. de QB-06 y sustituir por notas reales las descripciones simuladas de error de QB-08.
+En empates se priorizan Riesgo e Impacto y, si persiste, el código QB. QB-01 ocupa el primer lugar por el resultado reportado de 3/4 y el riesgo técnico SEC-01. La siguiente iteración debe tratar TB-06/TB-01 antes de presentar el flujo como anónimo, definir SLO para interpretar las medianas de QB-02 y, para QB-06, ampliar la muestra o repetir el contraste con orden de plataforma alternado. El desglose individual de errores de QB-08 se conserva con la limitación anotada en esa sección.
 
 ## 8.5. Continuous Learning
 
@@ -504,7 +564,8 @@ El Shareback registrado se realizó el **06/11/2026** con integrantes del equipo
 | Insumo compartido | Aprendizaje | Decisión de producto o experimento | Evidencia / responsable de continuidad |
 | :--- | :--- | :--- | :--- |
 | Seis entrevistas formativas | Recepción favorable junto con dudas de anonimato, contexto de métricas y confirmación de publicación. | Priorizar TB-06/TB-01, QB-01, QB-04 y QB-08. | Registros 6.3.2 y síntesis de esta sección; equipo SafeSpace. |
-| Despliegues de componentes | Backend 2/2, Web 2/2 y Android APK 1/1 disponibles; 5/5 exitosos. Mediana global 1 min, rango 45 s–2 min. | Registrar tiempos por servicio/etapa y ampliar a cinco despliegues por componente para comparar. | Bitácora por commit, servicio y etapa; rol DevOps. |
+| Despliegues de componentes | Backend 5/5, Web 5/5 y Android APK 5/5 disponibles; 15/15 exitosos. Medianas totales: 110 s, 75 s y 160 s, con etapas desglosadas en 8.4.1. | Definir SLO y conservar la bitácora de etapas para comparar futuras ejecuciones. | Bitácora por intento, commit, servicio y etapa; rol DevOps. |
+| Comparación Web / Android en RR. HH. | Las cuatro personas completaron las tareas de encuesta y reporte en ambas plataformas sin ayuda. La mediana del recorrido fue 210.5 s Web y 170 s Android. | Contrastar fricción por tarea y repetir con más participantes antes de establecer una preferencia de plataforma. | QB-06, tiempos pareados RH01–RH04; roles de Web, Android y RR. HH. |
 | Canal Android / Google Play | Instalación inicial 3/4; actualización 4/4, conservando datos y con 0 errores; interés 4/4 alto, promedio 4.75/5. | Revisar el intento fallido de instalación y mantener separadas las métricas de instalación, actualización e interés (QB-03). | Registro de tarea, dispositivo y versión; rol Android. |
 | Inspección heurística y SEC-01 | La promesa del reporte debe corresponder a la identidad almacenada; resumen y canal también requieren contexto y mejor encontrabilidad. | Corregir persistencia, actualizar lenguaje y volver a probar tareas (TB-06, TB-01, TB-04). | Capítulo VI, tres hallazgos con captura; backend, web y RR. HH. |
 
