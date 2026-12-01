@@ -213,6 +213,14 @@
       Precisión de QB-04: los dos errores reportados ocurrieron antes de las respuestas correctas; se conserva la ayuda registrada sin atribución individual.
     </td>
   </tr>
+  <tr>
+    <td align="center">V1.23.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      QB-08 precisa el resultado agregado: 8/8 tareas completadas (100 %), 0 intervenciones y 4 errores totales; queda pendiente clasificar y describir los errores por tarea.
+    </td>
+  </tr>
 
 </tbody>
 </table>
