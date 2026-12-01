@@ -197,6 +197,14 @@
       Corrección de resultados reportados para QB-02 (cinco despliegues), QB-03 (interés verbal de los cuatro participantes) y QB-06 (duración de 5–10 minutos por plataforma); actualización de brechas y conclusiones. Se señalan los desgloses que aún faltan para confirmar los indicadores autónomos y por componente.
     </td>
   </tr>
+  <tr>
+    <td align="center">V1.21.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      Incorporación del desglose de QB-04 (4/4 aciertos por ítem y en conjunto), QB-05 (3/4 finalizaciones sin ayuda y 1/4 con ayuda) y QB-08 (4/4 profesionales de RR. HH. completaron ambas tareas sin ayuda); actualización de análisis y conclusiones.
+    </td>
+  </tr>
 
 </tbody>
 </table>
