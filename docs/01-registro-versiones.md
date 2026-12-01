@@ -226,7 +226,7 @@
     <td align="center">30/11/26</td>
     <td>Equipo SafeSpace</td>
     <td>
-      Incorporación de QB-02 (5/5 despliegues disponibles y conteo por componente), QB-03 (4/4 actualizaciones, conservación de datos e interés 4.75/5), QB-06 (tiempos pareados E01–E04) y QB-08 (3 errores en encuesta, 1 en reporte, corregidos sin ayuda). Se excluyen como evidencia real los ejemplos de error marcados como simulados.
+      Incorporación de QB-02 (5/5 despliegues disponibles y conteo por componente), QB-03 (4/4 actualizaciones, conservación de datos e interés 4.75/5), QB-06 (tiempos pareados E01–E04) y QB-08 (3 errores en encuesta, 1 en reporte, corregidos sin ayuda). En esta versión se clasificaron por error los ejemplos de QB-08 como simulados; la clasificación se corrige en V1.26.0.
     </td>
   </tr>
   <tr>
@@ -234,7 +234,15 @@
     <td align="center">30/11/26</td>
     <td>Equipo SafeSpace</td>
     <td>
-      Actualización de QB-02 con la bitácora real de 15 despliegues (cinco por componente), disponibilidad 15/15 y medianas por etapa para Backend, Web y Android. Actualización de QB-06 con tiempos pareados reales de RR. HH. para creación de encuesta, gestión de reporte y recorrido completo en Web y Android; corrección de análisis, priorización, Shareback y conclusiones. Se mantiene separado el desglose de errores de QB-08 conforme a su propia nota de evidencia.
+      Actualización de QB-02 con la bitácora real de 15 despliegues (cinco por componente), disponibilidad 15/15 y medianas por etapa para Backend, Web y Android. Actualización de QB-06 con tiempos pareados reales de RR. HH. para creación de encuesta, gestión de reporte y recorrido completo en Web y Android; corrección de análisis, priorización, Shareback y conclusiones. El desglose individual de QB-08 permaneció separado a la espera de confirmar su clasificación; se confirma como observación real en V1.26.0.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">V1.26.0</td>
+    <td align="center">30/11/26</td>
+    <td>Equipo SafeSpace</td>
+    <td>
+      Corrección de QB-08: se incorporan como reales los cuatro errores observados por RH01–RH04 y sus resoluciones sin ayuda. Se añaden al Capítulo VIII la fecha de las entrevistas To-Be (23/11/2026) y las plataformas utilizadas por los ocho participantes (Web en Windows y aplicación Android). Se retiran del Anexo B las exposiciones anteriores de AV1, Trabajo Parcial y AV2 que no forman parte de los entregables solicitados para esta entrega.
     </td>
   </tr>
 
