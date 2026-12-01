@@ -15,10 +15,10 @@ La relación se amplía con cada entrega del proyecto. Cada video indica la entr
 
 | Entrega | Material | Enlace |
 | :--- | :--- | :--- |
-| AV1 | About the Product — video de presentación de SafeSpace | [Ver en YouTube](https://youtu.be/LQMtdRskbRs) · [Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA?e=68BqeS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
-| Trabajo Final | About-the-Product Intro Video | Se documenta el video de producto AV1 en 5.3; insertar una captura real del corte elegido y confirmar si se reutiliza o se publica una versión final actualizada. |
-| Trabajo Final | Video App Validation | Pendiente: enlace de Stream, duración, captura del video y evidencia de la prueba/distribución móvil realmente realizada. |
-| Trabajo Final | Video About-the-Team | Pendiente: enlace de Stream y YouTube, duración, secuencia de contenidos con tiempos y fotograma representativo. |
+| AV1 | About the Product — video de presentación de SafeSpace | [Ver en YouTube](https://youtu.be/LQMtdRskbRs) · [Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA) |
+| Trabajo Final | About-the-Product Intro Video | [Ver en Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA). La sección 5.3 documenta el video AV1. Queda pendiente el fotograma y la confirmación del corte para el Trabajo Final. |
+| Trabajo Final | Video App Validation | [Ver en Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312566_upc_edu_pe/IQBG46_EHSlnQI-gWpoO8nmgAcp7Ozqk08Vk8iUWj4oAul0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2768ay). Quedan pendientes la duración, la captura del video y la evidencia de la prueba y distribución móvil. |
+| Trabajo Final | Video About-the-Team | [Ver en Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQDDPyy_E3TSQZP9Ku4Q2rFqAbUTAkkGCSxRhIzP3zUmLFs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JK4MtI). Quedan pendientes el enlace de YouTube, la duración, las secuencias con tiempos y el fotograma representativo. |
 
 ## Anexo C. Repositorios y servicios publicados
 

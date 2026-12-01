@@ -539,7 +539,7 @@ El video **About the Product-SafeSpace** presenta el problema de comunicación y
 | :---- | :---------- |
 | Título | About the Product-SafeSpace |
 | Duración | 02:06 |
-| URL Microsoft Stream / OneDrive | [Ver video en Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA?e=68BqeS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| URL Microsoft Stream / OneDrive | [Ver video en Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA) |
 | URL YouTube | [Ver video en YouTube](https://youtu.be/LQMtdRskbRs) |
 
 | Tiempo | Contenido |

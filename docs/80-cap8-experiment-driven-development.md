@@ -586,7 +586,7 @@ El video **About the Product-SafeSpace** dura 02:06 y presenta el problema, la p
 
 | Evidencia | Registro |
 | :--- | :--- |
-| Microsoft 365 / Stream | [Ver About the Product-SafeSpace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA?e=68BqeS&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Microsoft 365 / Stream | [Ver About the Product-SafeSpace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202412316_upc_edu_pe/IQCGpIJb9aonTLG1yEctvKw2ASu2vkNiDx2fEkP3M_4wXiA) |
 | YouTube | [Ver About the Product-SafeSpace](https://youtu.be/LQMtdRskbRs) |
 | Retroalimentación registrada | Paráfrasis autorizada por el equipo: un empleado describió SafeSpace como una aplicación creativa y esperada en una empresa; no es una cita textual. |
 

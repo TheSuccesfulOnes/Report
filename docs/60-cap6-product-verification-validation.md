@@ -398,6 +398,8 @@ No se atribuyen revisiones ni aprobaciones individuales sin su registro correspo
 
 ## 6.3. Validation Interviews
 
+[Ver el video App Validation en Microsoft 365](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312566_upc_edu_pe/IQBG46_EHSlnQI-gWpoO8nmgAcp7Ozqk08Vk8iUWj4oAul0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2768ay).
+
 Las entrevistas de validación buscan conocer cómo personas de los dos segmentos entienden SafeSpace y sus flujos. La sección 6.3.2 registra las seis entrevistas reales realizadas: tres empleados y tres profesionales de Recursos Humanos. Las preguntas de 6.3.1 funcionan como guía temática; las entrevistas se resumen a partir de las transcripciones recibidas y no se presentan como aplicación literal de esta guía. Los resultados de las demostraciones y tareas se integran con estas mismas seis personas, sin contar una segunda muestra.
 
 ### 6.3.1. Interview Design
